@@ -1,0 +1,20 @@
+{
+  "name": "webforms_igcdatachart",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "igniteui-webcomponents-charts": "^6.3.1",
+    "igniteui-webcomponents-core": "^6.3.1"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
